@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="200" viewBox="0 0 1080 200" role="img" aria-labelledby="title">
+  <title id="title">Trusted Context</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.25">
+      <stop stop-color="#101839"/>
+      <stop offset="0.64" stop-color="#151f53"/>
+      <stop offset="1" stop-color="#253e9f"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="0.2" y1="1" x2="0.9" y2="0">
+      <stop stop-color="#889bff"/>
+      <stop offset="1" stop-color="#f1f5ff"/>
+    </linearGradient>
+    <pattern id="points" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1" fill="#b6c4ff" opacity=".26"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1080" height="200" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="200" fill="url(#bg)"/>
+    <rect x="612" width="468" height="200" fill="url(#points)"/>
+    <g fill="none" stroke="#879fff">
+      <circle cx="867" cy="100" r="122" opacity=".48"/>
+      <circle cx="867" cy="100" r="175" opacity=".3"/>
+      <circle cx="867" cy="100" r="239" opacity=".2"/>
+      <path d="M578 202 Q645 110 722 123 T818 149 Q858 164 916 51 T1094 17" stroke-width="2.5"/>
+      <path d="M658 -8 752 59 818 149 962 177 1057 104 1090 116M722 123 752 59 916 51 1057 104M962 177 916 51" opacity=".65" stroke-width="1.6"/>
+    </g>
+    <g fill="#9bacff">
+      <circle cx="722" cy="123" r="5"/>
+      <circle cx="752" cy="59" r="7"/>
+      <circle cx="962" cy="177" r="6"/>
+      <circle cx="1057" cy="104" r="5"/>
+    </g>
+    <circle cx="867" cy="100" r="69.3" fill="#17245d" stroke="url(#orbit)" stroke-width="9"/>
+    <circle cx="818" cy="149" r="17" fill="#9bacff" stroke="#fff" stroke-width="4"/>
+    <circle cx="916" cy="51" r="24" fill="#4262ff" stroke="#fff" stroke-width="4"/>
+    <text x="52" y="123" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="64" font-weight="700" letter-spacing="-2.5" fill="#ffffff">Trusted Context</text>
+  </g>
+</svg>
